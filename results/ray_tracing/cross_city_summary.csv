@@ -1,0 +1,5 @@
+city,algo,seed,steps,final_coverage_ratio,final_served_uts,final_min_energy_norm,final_mean_energy_norm,normalized_network_lifetime,episode_reward,scene_name,scene_path,xy_center_x,xy_center_y,xy_span_x,xy_span_y,n_uavs,n_uts,comm_radius_m,coverage_metric,threshold_db,uav_init_mode,ut_cluster_zone,uav_ut_min_distance_m
+Munich,GADC,260701,38,0.55,33,0.0,0.36691428571428625,0.6333333333333333,37.67034566402435,munich,,40.0,80.0,300.0,240.0,5,60,150.0,snr,30.0,separated_from_uts,east,3.0845196104632757
+Munich,MADDPG,260701,60,0.15,9,0.519999999999998,0.7085714285714295,1.0,56.37299954891205,munich,,40.0,80.0,300.0,240.0,5,60,150.0,snr,30.0,separated_from_uts,east,166.30781947413584
+Etoile,GADC,260701,46,0.6333333333333333,38,0.0,0.09108571428571438,0.7666666666666667,46.51083981990814,etoile,,0.0,0.0,300.0,240.0,5,60,150.0,snr,30.0,separated_from_uts,east,8.122728402981496
+Etoile,MADDPG,260701,60,0.45,27,0.005714285714287223,0.4000000000000007,1.0,60.883284509181976,etoile,,0.0,0.0,300.0,240.0,5,60,150.0,snr,30.0,separated_from_uts,east,166.30781947413584

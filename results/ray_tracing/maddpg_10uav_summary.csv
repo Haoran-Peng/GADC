@@ -1,0 +1,4 @@
+algo,test_seed,steps,final_coverage_ratio,final_served_uts,final_min_energy_norm,normalized_network_lifetime,episode_reward
+maddpg,200000,60,0.65,39,0.0,1.0,68.6001906095729
+maddpg,200001,54,0.65,39,0.0,0.9,61.924285823949695
+maddpg,200002,57,0.7833333333333333,47,0.0,0.95,72.71895255285213
